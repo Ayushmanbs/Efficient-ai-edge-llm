@@ -1,0 +1,30 @@
+# Model weights
+*.gguf
+*.safetensors
+
+# Build files
+build/
+*.o
+*.so
+
+# Python cache and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials and sensitive files
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Disk backups
+*.img
+*.iso
+
+# Temporary files
+*.tmp
+.DS_Store
