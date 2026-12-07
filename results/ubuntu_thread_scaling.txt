@@ -1,0 +1,12 @@
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       1 |           pp128 |        216.01 ± 0.81 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       1 |            tg64 |         69.56 ± 1.81 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       2 |           pp128 |        407.77 ± 2.73 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       2 |            tg64 |         99.44 ± 2.66 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       4 |           pp128 |       718.00 ± 13.29 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       4 |            tg64 |        117.16 ± 0.95 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       8 |           pp128 |       666.18 ± 12.67 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       8 |            tg64 |         99.13 ± 2.58 |
+
+build: 9183a552e (12374)
