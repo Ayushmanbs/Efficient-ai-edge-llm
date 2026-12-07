@@ -1,0 +1,5 @@
+device,mode,threads,memory_budget_mib,predicted_ram_mib,predicted_generation_tps
+ubuntu,automatic,4,3275.82,147.36,117.16
+ubuntu,restricted,2,147.00,146.95,99.44
+pi,automatic,4,605.47,136.60,9.91
+pi,restricted,3,136.55,136.54,8.20

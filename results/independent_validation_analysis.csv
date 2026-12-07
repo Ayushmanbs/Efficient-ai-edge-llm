@@ -1,0 +1,5 @@
+device,mode,threads,memory_budget_mib,v1_predicted_ram_mib,v2_adjusted_ram_mib,predicted_generation_tps,prompt_tps,generation_tps,peak_ram_kib,elapsed_seconds,cpu_percent,exit_status,actual_ram_mib,v1_absolute_error_mib,v2_absolute_error_mib,error_reduction_pct,throughput_error_pct,within_memory_budget,within_adjusted_estimate,successful_execution
+ubuntu,automatic,4,3269.48,147.36,162.36,117.16,363.7,63.8,163004,1.6,302,0,159.18359375,11.823593749999986,3.1764062500000136,73.1350186993695,83.63636363636364,True,True,True
+ubuntu,intermediate,2,162.0,146.95,161.95,99.44,304.3,60.8,162948,1.62,165,0,159.12890625,12.178906250000011,2.8210937499999886,76.83623067547641,63.55263157894737,True,True,True
+pi,automatic,4,605.23,136.6,151.6,9.91,16.1,9.1,152736,12.51,334,0,149.15625,12.556250000000006,2.4437499999999943,80.53758088601299,8.901098901098907,True,True,True
+pi,intermediate,3,151.55,136.54,151.54,8.2,12.3,7.7,152720,14.88,262,0,149.140625,12.600625000000008,2.399374999999992,80.95828579931559,6.493506493506482,True,True,True

@@ -1,0 +1,5 @@
+device,mode,threads,memory_budget_mib,predicted_ram_mib,predicted_generation_tps,prompt_tps,generation_tps,peak_ram_kib,elapsed_seconds,cpu_percent,exit_status,actual_ram_mib,throughput_error_pct,ram_overhead_mib,ram_error_pct,within_memory_budget
+ubuntu,automatic,4,3275.82,147.36,117.16,437.6,70.6,163660,1.43,303,0,159.82,65.95,12.46,7.8,True
+ubuntu,restricted,2,147.0,146.95,99.44,295.7,63.9,163064,1.57,164,0,159.24,55.62,12.29,7.72,False
+pi,automatic,4,605.47,136.6,9.91,16.1,9.1,152612,12.4,334,0,149.04,8.9,12.44,8.34,True
+pi,restricted,3,136.55,136.54,8.2,12.3,7.7,152588,14.71,262,0,149.01,6.49,12.47,8.37,False

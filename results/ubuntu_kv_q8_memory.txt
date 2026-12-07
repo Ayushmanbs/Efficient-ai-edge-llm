@@ -1,0 +1,29 @@
+| model                          |       size |     params | backend    | threads | type_k |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | -----: | --------------: | -------------------: |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       4 |   q8_0 |          pp1024 |        427.23 ± 0.00 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       4 |   q8_0 |           tg128 |        139.37 ± 0.00 |
+
+build: cd4ed902e (12275)
+	Command being timed: "/home/ayush/llama.cpp/build/bin/llama-bench -m /home/ayush/llama.cpp/models/SmolLM2-135M-Instruct-Q4_K_M.gguf -t 4 -p 1024 -n 128 -ctk q8_0 -ctv f16 -r 1"
+	User time (seconds): 23.02
+	System time (seconds): 0.08
+	Percent of CPU this job got: 394%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 176972
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 22989
+	Voluntary context switches: 21
+	Involuntary context switches: 1781
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

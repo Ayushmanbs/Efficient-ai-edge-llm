@@ -1,0 +1,5 @@
+device,mode,threads,prompt_tps,generation_tps,peak_ram_kib,elapsed_seconds,cpu_percent,exit_status
+ubuntu,automatic,4,437.6,70.6,163660,1.43,303,0
+ubuntu,restricted,2,295.7,63.9,163064,1.57,164,0
+pi,automatic,4,16.1,9.1,152612,12.40,334,0
+pi,restricted,3,12.3,7.7,152588,14.71,262,0

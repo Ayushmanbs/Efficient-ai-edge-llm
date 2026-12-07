@@ -1,0 +1,5 @@
+device,mode,memory_budget_mib,v1_threads,v2_threads,v1_predicted_ram_mib,v2_adjusted_ram_mib,actual_v1_ram_mib
+ubuntu,automatic,3269.48,4,4,147.36,162.36,159.82
+ubuntu,restricted,147.00,2,0,146.95,161.95,159.24
+pi,automatic,605.23,4,4,136.60,151.60,149.04
+pi,restricted,136.55,3,0,136.54,151.54,149.01

@@ -1,0 +1,20 @@
+Mode: Simulated memory constraint
+Device profile: pi
+CPU threads: 4
+Available RAM: 755.69 MiB
+Memory budget: 151.55 MiB
+Safety margin: 15.00 MiB
+
+Configuration Evaluation
+------------------------
+1 threads | Predicted: 136.61 MiB | Adjusted: 151.61 MiB | 3.08 tokens/s | Rejected
+2 threads | Predicted: 136.42 MiB | Adjusted: 151.42 MiB | 5.63 tokens/s | Feasible
+3 threads | Predicted: 136.54 MiB | Adjusted: 151.54 MiB | 8.20 tokens/s | Feasible
+4 threads | Predicted: 136.60 MiB | Adjusted: 151.60 MiB | 9.91 tokens/s | Rejected
+
+Recommended Configuration
+-------------------------
+Threads: 3
+Peak RAM: 136.54 MiB
+Adjusted RAM: 151.54 MiB
+Expected throughput: 8.20 tokens/s

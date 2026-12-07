@@ -1,0 +1,18 @@
+Mode: Automatic hardware detection
+Device profile: pi
+CPU threads: 4
+Available RAM: 756.84 MiB
+Memory budget: 605.47 MiB
+
+Configuration Evaluation
+------------------------
+1 threads | 136.61 MiB | 3.08 tokens/s | Feasible
+2 threads | 136.42 MiB | 5.63 tokens/s | Feasible
+3 threads | 136.54 MiB | 8.20 tokens/s | Feasible
+4 threads | 136.60 MiB | 9.91 tokens/s | Feasible
+
+Recommended Configuration
+-------------------------
+Threads: 4
+Peak RAM: 136.60 MiB
+Expected throughput: 9.91 tokens/s

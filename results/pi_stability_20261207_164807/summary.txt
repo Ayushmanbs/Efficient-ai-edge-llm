@@ -1,0 +1,7 @@
+Total runs: 13
+Successful runs: 13
+Failed runs: 0
+Elapsed seconds: 319
+temp=54.2'C
+throttled=0x50005
+frequency(48)=600000000

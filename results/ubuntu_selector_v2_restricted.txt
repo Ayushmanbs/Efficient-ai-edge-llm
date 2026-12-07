@@ -1,0 +1,15 @@
+Mode: Simulated memory constraint
+Device profile: ubuntu
+CPU threads: 8
+Available RAM: 4092.82 MiB
+Memory budget: 147.00 MiB
+Safety margin: 15.00 MiB
+
+Configuration Evaluation
+------------------------
+1 threads | Predicted: 146.64 MiB | Adjusted: 161.64 MiB | 69.56 tokens/s | Rejected
+2 threads | Predicted: 146.95 MiB | Adjusted: 161.95 MiB | 99.44 tokens/s | Rejected
+4 threads | Predicted: 147.36 MiB | Adjusted: 162.36 MiB | 117.16 tokens/s | Rejected
+8 threads | Predicted: 148.30 MiB | Adjusted: 163.30 MiB | 99.13 tokens/s | Rejected
+
+No feasible configuration found.

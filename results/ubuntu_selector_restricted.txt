@@ -1,0 +1,18 @@
+Mode: Simulated memory constraint
+Device profile: ubuntu
+CPU threads: 8
+Available RAM: 4087.41 MiB
+Memory budget: 147.00 MiB
+
+Configuration Evaluation
+------------------------
+1 threads | 146.64 MiB | 69.56 tokens/s | Feasible
+2 threads | 146.95 MiB | 99.44 tokens/s | Feasible
+4 threads | 147.36 MiB | 117.16 tokens/s | Rejected
+8 threads | 148.30 MiB | 99.13 tokens/s | Rejected
+
+Recommended Configuration
+-------------------------
+Threads: 2
+Peak RAM: 146.95 MiB
+Expected throughput: 99.44 tokens/s

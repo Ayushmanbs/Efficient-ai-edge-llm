@@ -1,0 +1,8 @@
+| model                          |       size |     params | backend    | threads | type_k |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | -----: | --------------: | -------------------: |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       4 |    f16 |          pp1024 |        686.61 ± 0.93 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       4 |    f16 |           tg128 |        140.89 ± 1.76 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       4 |   q8_0 |          pp1024 |        426.83 ± 0.66 |
+| llama 256M Q4_K - Medium       |  98.87 MiB |   134.52 M | CPU        |       4 |   q8_0 |           tg128 |        141.10 ± 0.66 |
+
+build: cd4ed902e (12275)

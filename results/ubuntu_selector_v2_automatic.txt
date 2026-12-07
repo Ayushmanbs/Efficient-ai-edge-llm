@@ -1,0 +1,20 @@
+Mode: Automatic hardware detection
+Device profile: ubuntu
+CPU threads: 8
+Available RAM: 4086.85 MiB
+Memory budget: 3269.48 MiB
+Safety margin: 15.00 MiB
+
+Configuration Evaluation
+------------------------
+1 threads | Predicted: 146.64 MiB | Adjusted: 161.64 MiB | 69.56 tokens/s | Feasible
+2 threads | Predicted: 146.95 MiB | Adjusted: 161.95 MiB | 99.44 tokens/s | Feasible
+4 threads | Predicted: 147.36 MiB | Adjusted: 162.36 MiB | 117.16 tokens/s | Feasible
+8 threads | Predicted: 148.30 MiB | Adjusted: 163.30 MiB | 99.13 tokens/s | Feasible
+
+Recommended Configuration
+-------------------------
+Threads: 4
+Peak RAM: 147.36 MiB
+Adjusted RAM: 162.36 MiB
+Expected throughput: 117.16 tokens/s

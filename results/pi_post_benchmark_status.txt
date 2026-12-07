@@ -1,0 +1,7 @@
+Mon  7 Dec 00:27:42 GMT 2026
+temp=40.8'C
+throttled=0x50005
+frequency(48)=600000000
+               total        used        free      shared  buff/cache   available
+Mem:           905Mi       145Mi       489Mi       3.7Mi       326Mi       759Mi
+Swap:          904Mi          0B       904Mi
